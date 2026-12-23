@@ -346,6 +346,7 @@ nav {
 /* ── PARTNERS ── */
 .partners-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
 .partner-card {
+  display: block;
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -354,6 +355,7 @@ nav {
   transition: all .25s;
   box-shadow: var(--shadow);
 }
+a.partner-card { cursor: pointer; }
 .partner-card:hover { border-color: rgba(37,99,176,.3); box-shadow: var(--shadow-md); transform: translateY(-2px); }
 .p-name  { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--navy); display: block; margin-bottom: 6px; }
 .p-tier  { font-size: 9px; color: var(--blue); letter-spacing: 1.5px; text-transform: uppercase; font-family: 'JetBrains Mono', monospace; display: block; margin-bottom: 10px; }

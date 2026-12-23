@@ -130,9 +130,24 @@ function submitForm(e) {
     return;
   }
 
+  /* ── Guard: EmailJS SDK failed to load ── */
+  if (typeof emailjs === 'undefined') {
+    btn.textContent   = originalText;
+    btn.disabled      = false;
+    btn.style.opacity = '1';
+    if (errDiv) {
+      errDiv.textContent   = 'Unable to connect to email service. Please email us directly at contact@daqai.org';
+      errDiv.style.display = 'block';
+    }
+    return;
+  }
+
   /* ── EmailJS send ── */
   emailjs.send(EJS_SERVICE_ID, EJS_TEMPLATE_ID, data)
     .then(() => {
+      btn.textContent   = originalText;
+      btn.disabled      = false;
+      btn.style.opacity = '1';
       _showFormSuccess(data);
     })
     .catch((err) => {

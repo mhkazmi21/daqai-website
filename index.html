@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="shared.css"/>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
 
@@ -183,7 +184,7 @@
     <div class="partners-grid">
       <div class="partner-card"><span class="p-name">Lenovo</span><span class="p-tier">360 Authorized Partner</span><p>Intelligent Devices &amp; Infrastructure Solutions in Pakistan</p></div>
       <div class="partner-card"><span class="p-name">Dell</span><span class="p-tier">Technologies Authorized Partner</span><p>Enterprise Hardware &amp; Infrastructure Solutions</p></div>
-      <div class="partner-card"><span class="p-name">NexaVM</span><span class="p-tier">Enterprise Reseller</span><p>Virtualisation, HCI &amp; Cloud Infrastructure Platforms</p></div>
+      <a class="partner-card" href="services/DAQAI_NexaVM_Brochure.pdf" target="_blank" rel="noopener noreferrer"><span class="p-name">NexaVM</span><span class="p-tier">Enterprise Reseller</span><p>Virtualisation, HCI &amp; Cloud Infrastructure Platforms</p></a>
       <div class="partner-card"><span class="p-name">SGBox</span><span class="p-tier">Security Partner</span><p>SIEM &amp; SOAR Advanced Bundle — Next-Gen Security</p></div>
     </div>
   </div>
@@ -295,6 +296,7 @@
             <option>Managed IT Services</option>
             <option>ICT Consulting</option>
             <option>Hardware &amp; Software</option>
+            <option>Intelligence Solutions</option>
             <option>Software Development</option>
             <option>Resource Outsourcing</option>
             <option>General Enquiry</option>
@@ -306,10 +308,11 @@
         <p style="font-size:11px;color:var(--slate2)">We'll respond within <strong>24 hours</strong>.</p>
         <button type="submit" class="btn btn-navy">Send Request →</button>
       </div>
+      <p id="form-error" style="color:#c0392b;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
     </form>
     <div id="form-success" style="display:none;text-align:center;padding:24px 0">
       <div style="font-size:48px;margin-bottom:16px">✅</div>
-      <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:10px">Thank you!</h3>
+      <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:10px">Thank you, <span id="success-name">there</span>!</h3>
       <p style="font-size:14px;color:var(--slate2);margin-bottom:20px;">Your request has been sent. We'll be in touch within 24 hours.</p>
       <div style="margin-bottom:16px;font-size:13px;color:var(--navy);">📧 <a href="mailto:contact@daqai.org" style="color:var(--blue);">contact@daqai.org</a></div>
       <div style="margin-bottom:20px;font-size:13px;color:var(--navy);">📞 <a href="tel:+923215487114" style="color:var(--blue);">+92 321 5487114</a></div>
