@@ -190,8 +190,9 @@ nav.nav-scrolled {
   transition: height .28s ease;
 }
 nav.nav-scrolled .nav-inner { height: 64px; }
+nav.nav-scrolled .logo img { height: 40px !important; }
 .logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
-.logo img { height: 36px !important; width: auto; display: block; object-fit: contain; transition: transform .2s ease, opacity .2s ease; }
+.logo img { height: 46px !important; width: auto; display: block; object-fit: contain; transition: transform .2s ease, opacity .2s ease, height .28s ease; }
 .logo:hover img { opacity: .85; transform: scale(1.03); }
 .logo-text {
   font-family: 'Playfair Display', serif;
@@ -1410,7 +1411,7 @@ select.form-input {
 
 @media (max-width: 560px) {
   .nav-cta        { padding: 7px 12px; font-size: 11px; }
-  .logo img       { height: 30px !important; }
+  .logo img       { height: 36px !important; }
   .logo-text      { font-size: 18px; }
   .svc-process    { grid-template-columns: 1fr; }
   .other-svc-grid { grid-template-columns: 1fr 1fr; }

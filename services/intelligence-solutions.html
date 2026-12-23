@@ -40,6 +40,16 @@
   .intel-card:hover { border-color: rgba(26,43,69,.3); box-shadow: var(--shadow-md); transform: translateY(-3px); }
   .intel-card:hover::before { opacity: 1; }
   .intel-card-icon { font-size: 32px; margin-bottom: 16px; }
+  .intel-card-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .intel-card-head .intel-card-icon,
+  .intel-card-head .category-label {
+    margin-bottom: 0;
+  }
   .intel-card h3 { font-size: 17px; color: var(--navy); margin-bottom: 10px; }
   .intel-card p  { font-size: 13px; color: var(--slate2); line-height: 1.8; margin-bottom: 14px; }
   .intel-sub-list { list-style: none; padding-top: 14px; border-top: 1px solid var(--border); }
@@ -200,8 +210,10 @@
 
       <!-- 1. COMMUNICATION INTERCEPTION -->
       <div class="intel-card">
-        <div class="category-label">Category 01</div>
-        <div class="intel-card-icon">📡</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">📡</div>
+          <div class="category-label">Category 01</div>
+        </div>
         <h3>Communication Interception</h3>
         <p>Passive, semi-active, and hybrid interception systems covering cellular, satellite, Wi-Fi, radio, and microwave link communications — including lawful interception frameworks for LEAs.</p>
         <ul class="intel-sub-list">
@@ -220,8 +232,10 @@
 
       <!-- 2. JAMMING SOLUTIONS -->
       <div class="intel-card">
-        <div class="category-label">Category 02</div>
-        <div class="intel-card-icon">📶</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">📶</div>
+          <div class="category-label">Category 02</div>
+        </div>
         <h3>Jamming Solutions</h3>
         <p>Customisable electronic attack systems for disrupting cellular, satellite, drone, GPS, and radio communications — deployable across fixed, mobile, and portable configurations.</p>
         <ul class="intel-sub-list">
@@ -237,8 +251,10 @@
 
       <!-- 3. ANTI-DRONE SYSTEMS -->
       <div class="intel-card">
-        <div class="category-label">Category 03</div>
-        <div class="intel-card-icon">🚁</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">🚁</div>
+          <div class="category-label">Category 03</div>
+        </div>
         <h3>Anti-Drone Systems</h3>
         <p>Layered drone detection and neutralisation solutions using RF detection, jamming, spoofing, and hard-kill laser defence — scalable from portable handheld to integrated facility-wide systems.</p>
         <ul class="intel-sub-list">
@@ -253,8 +269,10 @@
 
       <!-- 4. COMMUNICATION SECURITY -->
       <div class="intel-card">
-        <div class="category-label">Category 04</div>
-        <div class="intel-card-icon">🔐</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">🔐</div>
+          <div class="category-label">Category 04</div>
+        </div>
         <h3>Communication Security</h3>
         <p>Hardened communication platforms and encryption solutions that enable Trojan-free, quantum-resistant secure communications across cellular and cyber media for sensitive operations.</p>
         <ul class="intel-sub-list">
@@ -268,8 +286,10 @@
 
       <!-- 5. ANALYSIS SOLUTIONS / C4ISR -->
       <div class="intel-card">
-        <div class="category-label">Category 05</div>
-        <div class="intel-card-icon">🖥️</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">🖥️</div>
+          <div class="category-label">Category 05</div>
+        </div>
         <h3>Analysis Solutions &amp; C4ISR</h3>
         <p>Advanced intelligence analysis platforms for law enforcement and defence — combining OSINT, voice and video forensics, cryptanalysis, and big data analytics into unified operational environments.</p>
         <ul class="intel-sub-list">
@@ -289,8 +309,10 @@
 
       <!-- 6. ELINT SYSTEMS -->
       <div class="intel-card">
-        <div class="category-label">Category 06</div>
-        <div class="intel-card-icon">📻</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">📻</div>
+          <div class="category-label">Category 06</div>
+        </div>
         <h3>ELINT Systems</h3>
         <p>Electronic intelligence systems for localising and monitoring electromagnetic transmitters, detecting unauthorised interception activity, and supporting search and rescue operations.</p>
         <ul class="intel-sub-list">
@@ -307,8 +329,10 @@
 
       <!-- 7. UNMANNED AERIAL SYSTEMS -->
       <div class="intel-card">
-        <div class="category-label">Category 07</div>
-        <div class="intel-card-icon">✈️</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">✈️</div>
+          <div class="category-label">Category 07</div>
+        </div>
         <h3>Unmanned Aerial Systems (UAS)</h3>
         <p>Military and civilian-grade unmanned aerial vehicles for ISR, combat, target acquisition, and loitering munitions applications — across VTOL, rotorcraft, and fixed-wing configurations.</p>
         <ul class="intel-sub-list">
@@ -323,8 +347,10 @@
 
       <!-- 8. SPECIALISED TRAINING -->
       <div class="intel-card">
-        <div class="category-label">Category 08</div>
-        <div class="intel-card-icon">🎓</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">🎓</div>
+          <div class="category-label">Category 08</div>
+        </div>
         <h3>Specialised Training</h3>
         <p>Customised professional training programmes for defence, intelligence, and law enforcement personnel — delivered by subject matter experts across cryptology, electronic warfare, and cyber security.</p>
         <ul class="intel-sub-list">
@@ -338,8 +364,10 @@
 
       <!-- 9. PROCUREMENT & SUPPLY -->
       <div class="intel-card">
-        <div class="category-label">Category 09</div>
-        <div class="intel-card-icon">📦</div>
+        <div class="intel-card-head">
+          <div class="intel-card-icon">📦</div>
+          <div class="category-label">Category 09</div>
+        </div>
         <h3>Procurement &amp; Supply</h3>
         <p>End-to-end procurement, importation, and supply of specialised intelligence and defence equipment for verified government and defence organisations in Pakistan — with full compliance documentation.</p>
         <ul class="intel-sub-list">
