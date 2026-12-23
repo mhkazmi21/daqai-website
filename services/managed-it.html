@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Managed IT Services — DAQAI</title>
 <meta name="description" content="DAQAI Managed IT Services — 24/7 monitoring, server and network management, data backup, patch management, and IT helpdesk support for Defence, Government, and Healthcare organisations in Pakistan."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="icon" type="image/png" href="../logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="../shared.css"/>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <style>
@@ -35,7 +36,7 @@
     transform: translateX(-50%);
     background: var(--blue);
     color: var(--white);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'IBM Plex Mono', monospace;
     font-size: 9px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
@@ -44,7 +45,7 @@
   }
   .sla-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
   .sla-tier {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'IBM Plex Mono', monospace;
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -79,7 +80,7 @@
   }
   .uptime-stat { text-align: center; flex: 1; min-width: 120px; }
   .uptime-num {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: 44px;
     font-weight: 700;
     color: var(--blue);
@@ -100,6 +101,7 @@
 <nav>
   <div class="nav-inner">
     <div class="logo" onclick="window.location='../index.html'">
+      <img src="../logo.png" alt="DAQAI Logo" style="height:42px;width:auto;display:block;"/>
       <div class="logo-text">DAQAI</div>
     </div>
     <ul class="nav-links">
@@ -125,7 +127,7 @@
     </div>
     <div style="font-size:52px;margin-bottom:20px;">🖥️</div>
     <h1 style="color:var(--white);max-width:700px;margin-bottom:20px;">Managed IT Services</h1>
-    <p style="color:rgba(255,255,255,.7);font-size:17px;max-width:620px;line-height:1.85;">
+    <p style="color:rgba(246,246,247,.7);font-size:17px;max-width:620px;line-height:1.85;">
       Proactive 24/7 monitoring and management that keeps your infrastructure running at peak
       performance — so your team can focus on what matters, not on keeping the lights on.
     </p>
@@ -134,9 +136,9 @@
       <a class="btn btn-white" href="../index.html#contact">Contact Us</a>
     </div>
     <!-- Uptime promise -->
-    <div style="display:inline-flex;align-items:center;gap:10px;margin-top:36px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:6px;padding:10px 18px;">
-      <span style="color:#2ecc71;font-size:18px;">●</span>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(255,255,255,.6);letter-spacing:1px;">
+    <div style="display:inline-flex;align-items:center;gap:10px;margin-top:36px;background:rgba(246,246,247,.08);border:1px solid rgba(246,246,247,.15);border-radius:6px;padding:10px 18px;">
+      <span style="color:var(--white);font-size:18px;">●</span>
+      <span style="font-family:'IBM Plex Mono', monospace;font-size:10px;color:rgba(246,246,247,.6);letter-spacing:1px;">
         99.9% uptime SLA · 24/7 monitoring · &lt;1hr critical response time
       </span>
     </div>
@@ -144,23 +146,23 @@
 </div>
 
 <!-- STATS -->
-<div style="background:var(--navy2);padding:36px 48px;">
-  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;">
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:0;padding:28px 24px;text-align:center;">
-      <div style="font-family:'Playfair Display',serif;font-size:40px;font-weight:700;color:var(--blue);">24/7</div>
-      <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:6px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;">Monitoring</div>
+<div class="stats-4-bar">
+  <div class="stats-4-grid">
+    <div style="background:rgba(246,246,247,.05);border:1px solid rgba(246,246,247,.08);border-radius:0;padding:28px 24px;text-align:center;">
+      <div style="font-family:'Manrope', sans-serif;font-size:40px;font-weight:700;color:var(--white);">24/7</div>
+      <div style="font-size:11px;color:rgba(246,246,247,.5);margin-top:6px;font-family:'IBM Plex Mono', monospace;letter-spacing:1px;text-transform:uppercase;">Monitoring</div>
     </div>
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:28px 24px;text-align:center;">
-      <div style="font-family:'Playfair Display',serif;font-size:40px;font-weight:700;color:var(--blue);">99.9%</div>
-      <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:6px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;">Uptime SLA</div>
+    <div style="background:rgba(246,246,247,.05);border:1px solid rgba(246,246,247,.08);padding:28px 24px;text-align:center;">
+      <div style="font-family:'Manrope', sans-serif;font-size:40px;font-weight:700;color:var(--white);">99.9%</div>
+      <div style="font-size:11px;color:rgba(246,246,247,.5);margin-top:6px;font-family:'IBM Plex Mono', monospace;letter-spacing:1px;text-transform:uppercase;">Uptime SLA</div>
     </div>
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:28px 24px;text-align:center;">
-      <div style="font-family:'Playfair Display',serif;font-size:40px;font-weight:700;color:var(--blue);">&lt;1hr</div>
-      <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:6px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;">Critical Response</div>
+    <div style="background:rgba(246,246,247,.05);border:1px solid rgba(246,246,247,.08);padding:28px 24px;text-align:center;">
+      <div style="font-family:'Manrope', sans-serif;font-size:40px;font-weight:700;color:var(--white);">&lt;1hr</div>
+      <div style="font-size:11px;color:rgba(246,246,247,.5);margin-top:6px;font-family:'IBM Plex Mono', monospace;letter-spacing:1px;text-transform:uppercase;">Critical Response</div>
     </div>
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:28px 24px;text-align:center;">
-      <div style="font-family:'Playfair Display',serif;font-size:40px;font-weight:700;color:var(--blue);">ISO</div>
-      <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:6px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;">27001 Aligned</div>
+    <div style="background:rgba(246,246,247,.05);border:1px solid rgba(246,246,247,.08);padding:28px 24px;text-align:center;">
+      <div style="font-family:'Manrope', sans-serif;font-size:40px;font-weight:700;color:var(--white);">ISO</div>
+      <div style="font-size:11px;color:rgba(246,246,247,.5);margin-top:6px;font-family:'IBM Plex Mono', monospace;letter-spacing:1px;text-transform:uppercase;">27001 Aligned</div>
     </div>
   </div>
 </div>
@@ -405,11 +407,12 @@
   </div>
 
   <div style="margin-top:56px;">
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,.4);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;text-align:center;">Other Services</div>
+    <div style="font-family:'IBM Plex Mono', monospace;font-size:9px;color:rgba(246,246,247,.4);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;text-align:center;">Other Services</div>
     <div class="other-svc-grid">
       <a class="other-svc" href="cybersecurity.html"><div class="other-svc-icon">🛡️</div><p>Cybersecurity</p></a>
       <a class="other-svc" href="ict-consulting.html"><div class="other-svc-icon">💡</div><p>ICT Consulting</p></a>
       <a class="other-svc" href="hardware-software.html"><div class="other-svc-icon">⚙️</div><p>Hardware &amp; Software</p></a>
+      <a class="other-svc" href="intelligence-solutions.html"><div class="other-svc-icon">🔭</div><p>Intelligence Solutions</p></a>
       <a class="other-svc" href="resource-outsourcing.html"><div class="other-svc-icon">👥</div><p>Resource Outsourcing</p></a>
       <a class="other-svc" href="software-development.html"><div class="other-svc-icon">🔧</div><p>Software Development</p></a>
     </div>
@@ -420,7 +423,10 @@
 <footer>
   <div class="footer-top">
     <div>
-      <div class="footer-logo">DAQAI</div>
+      <div class="footer-logo">
+        <img src="../logo.png" alt="DAQAI" style="height:32px;width:auto;filter:brightness(0) invert(1);opacity:.85;margin-bottom:8px;display:block;"/>
+        DAQAI
+      </div>
       <div class="footer-tagline">Secure · Transform · Excel</div>
       <p class="footer-desc">Enterprise IT solutions and cybersecurity services for Defence, Government and Healthcare sectors in Pakistan.</p>
     </div>
@@ -431,6 +437,8 @@
         <li><a href="managed-it.html">Managed IT Services</a></li>
         <li><a href="ict-consulting.html">ICT Consulting</a></li>
         <li><a href="hardware-software.html">Hardware &amp; Software</a></li>
+        <li><a href="intelligence-solutions.html">Intelligence Solutions</a></li>
+        <li><a href="resource-outsourcing.html">Resource Outsourcing</a></li>
         <li><a href="software-development.html">Software Development</a></li>
       </ul>
     </div>
@@ -447,12 +455,12 @@
       <ul class="fc-list">
         <li><a href="mailto:contact@daqai.org">contact@daqai.org</a></li>
         <li><a href="tel:+923215487114">+92 321 5487114</a></li>
-        <li style="color:rgba(255,255,255,.4);font-size:12px;margin-top:4px;">Islamabad, Pakistan</li>
+        <li style="color:rgba(246,246,247,.4);font-size:12px;margin-top:4px;">Islamabad, Pakistan</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 DAQAI Private Limited. All rights reserved.</span>
+    <span>© 2026 DAQAI Private Limited. All rights reserved.</span>
     <div class="cbadges">
       <span class="cbadge">Dell Technologies Authorized</span>
       <span class="cbadge">Lenovo 360 Authorized</span>
@@ -461,13 +469,13 @@
 </footer>
 
 <!-- MODAL -->
-<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(15,30,50,.55);backdrop-filter:blur(6px);"></div>
-<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(15,30,50,.22);overflow:hidden;">
-  <div style="background:linear-gradient(135deg,var(--navy),var(--slate));padding:32px 36px 28px;position:relative;">
-    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(255,255,255,.15);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;">Get In Touch</div>
-    <h3 style="font-family:'Playfair Display',serif;font-size:26px;color:#fff;font-weight:700;margin-bottom:6px;">Request a Managed IT Quote</h3>
-    <p style="font-size:13px;color:rgba(255,255,255,.65);">Tell us about your environment and we'll put together a tailored proposal within 48 hours.</p>
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(26,43,69,.55);backdrop-filter:blur(6px);"></div>
+<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(26,43,69,.22);overflow:hidden;">
+  <div style="background: var(--navy);padding:32px 36px 28px;position:relative;">
+    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(246,246,247,.15);border:none;color:#f6f6f7;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
+    <div style="font-family:'IBM Plex Mono', monospace;font-size:9px;color:rgba(246,246,247,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;">Get In Touch</div>
+    <h3 style="font-family:'Manrope', sans-serif;font-size:26px;color:#f6f6f7;font-weight:700;margin-bottom:6px;">Request a Managed IT Quote</h3>
+    <p style="font-size:13px;color:rgba(246,246,247,.65);">Tell us about your environment and we'll put together a tailored proposal within 48 hours.</p>
   </div>
   <div style="padding:32px 36px;">
     <form id="consult-form" onsubmit="submitForm(event)">
@@ -494,11 +502,11 @@
         <p style="font-size:11px;color:var(--slate2);">Proposal within <strong>48 hours</strong>.</p>
         <button type="submit" class="btn btn-navy">Send Request →</button>
       </div>
-      <p id="form-error" style="color:#c0392b;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
+      <p id="form-error" style="color:var(--navy);font-weight:600;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
     </form>
     <div id="form-success" style="display:none;text-align:center;padding:24px 0;">
       <div style="font-size:48px;margin-bottom:16px;">✅</div>
-      <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:10px;">Thank you, <span id="success-name">there</span>!</h3>
+      <h3 style="font-family:'Manrope', sans-serif;font-size:24px;color:var(--navy);margin-bottom:10px;">Thank you, <span id="success-name">there</span>!</h3>
       <p style="font-size:14px;color:var(--slate2);margin-bottom:20px;">Your request has been sent. We'll have a tailored proposal to you within <strong>48 hours</strong>.</p>
       <div style="margin-bottom:10px;font-size:13px;">📧 <a href="mailto:contact@daqai.org" style="color:var(--blue);">contact@daqai.org</a></div>
       <div style="margin-bottom:24px;font-size:13px;">📞 <a href="tel:+923215487114" style="color:var(--blue);">+92 321 5487114</a></div>

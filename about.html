@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>About DAQAI — Enterprise IT & Cybersecurity Solutions</title>
 <meta name="description" content="About DAQAI Private Limited — our mission, vision, values, and the team behind Pakistan's leading enterprise IT and cybersecurity solutions provider for Defence, Government, and Healthcare."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="icon" type="image/png" href="logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="shared.css"/>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <style>
@@ -14,7 +15,7 @@
 
   /* Hero */
   .about-hero {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--slate) 100%);
+    background: var(--navy);
     padding: 100px 48px 72px;
     position: relative;
     overflow: hidden;
@@ -23,18 +24,18 @@
     content: '';
     position: absolute; inset: 0;
     background-image:
-      linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      linear-gradient(rgba(246,246,247,.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(246,246,247,.03) 1px, transparent 1px);
     background-size: 52px 52px;
   }
   .about-hero::after {
     content: 'DAQAI';
     position: absolute;
     right: -20px; bottom: -40px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: 160px;
     font-weight: 700;
-    color: rgba(255,255,255,.04);
+    color: rgba(246,246,247,.04);
     pointer-events: none;
     white-space: nowrap;
   }
@@ -56,7 +57,7 @@
     box-shadow: var(--shadow);
   }
   .stat-card-num {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: 44px;
     font-weight: 700;
     color: var(--navy);
@@ -65,7 +66,7 @@
   }
   .stat-card-num span { color: var(--blue); }
   .stat-card-label { font-size: 13px; color: var(--slate2); line-height: 1.5; }
-  .stat-card.blue { background: var(--bluelt); border-color: rgba(37,99,176,.18); }
+  .stat-card.blue { background: var(--bluelt); border-color: rgba(26,43,69,.18); }
   .stat-card.blue .stat-card-num { color: var(--blue); }
 
   /* Story section */
@@ -95,7 +96,7 @@
     text-align: center;
   }
   .hq-badge .city { font-size: 16px; color: var(--white); font-weight: 600; margin-bottom: 4px; }
-  .hq-badge .addr { font-size: 11px; color: rgba(255,255,255,.4); line-height: 1.6; }
+  .hq-badge .addr { font-size: 11px; color: rgba(246,246,247,.4); line-height: 1.6; }
 
   /* Mission / Vision */
   .mv-grid {
@@ -119,14 +120,14 @@
   .mv-card .bg-letter {
     position: absolute;
     top: -20px; right: -10px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: 120px;
     font-weight: 700;
     pointer-events: none;
     line-height: 1;
   }
-  .mv-card.mission .bg-letter { color: rgba(37,99,176,.05); }
-  .mv-card.vision  .bg-letter { color: rgba(255,255,255,.04); }
+  .mv-card.mission .bg-letter { color: rgba(26,43,69,.05); }
+  .mv-card.vision  .bg-letter { color: rgba(246,246,247,.04); }
   .mv-card-icon {
     width: 48px; height: 48px;
     border-radius: 10px;
@@ -135,10 +136,10 @@
     margin-bottom: 24px;
     position: relative; z-index: 1;
   }
-  .mv-card.mission .mv-card-icon { background: var(--bluelt); border: 1px solid rgba(37,99,176,.15); }
-  .mv-card.vision  .mv-card-icon { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.1); }
+  .mv-card.mission .mv-card-icon { background: var(--bluelt); border: 1px solid rgba(26,43,69,.15); }
+  .mv-card.vision  .mv-card-icon { background: rgba(246,246,247,.1); border: 1px solid rgba(246,246,247,.1); }
   .mv-card h3 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: 22px;
     margin-bottom: 16px;
     position: relative; z-index: 1;
@@ -151,7 +152,7 @@
     position: relative; z-index: 1;
   }
   .mv-card.mission p { color: var(--slate2); }
-  .mv-card.vision  p { color: rgba(255,255,255,.6); }
+  .mv-card.vision  p { color: rgba(246,246,247,.6); }
 
   /* Values */
   .values-grid {
@@ -173,7 +174,7 @@
     background: var(--navy);
     border-radius: 8px;
     display: flex; align-items: center; justify-content: center;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'IBM Plex Mono', monospace;
     font-size: 12px; font-weight: 600; color: var(--white);
     flex-shrink: 0;
   }
@@ -184,20 +185,20 @@
   .vendor-strip {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 2px;
-    max-width: 900px;
+    gap: 16px;
+    max-width: 960px;
     margin: 48px auto 0;
   }
   .vendor-item {
-    background: rgba(255,255,255,.06);
-    border: 1px solid rgba(255,255,255,.08);
+    background: rgba(246,246,247,.06);
+    border: 1px solid rgba(246,246,247,.08);
     padding: 32px 24px;
     text-align: center;
     transition: background .2s;
   }
-  .vendor-item:hover { background: rgba(255,255,255,.12); }
-  .vendor-item .v-name { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
-  .vendor-item .v-tier { font-size: 9px; color: var(--slate3); letter-spacing: 1.5px; text-transform: uppercase; font-family: 'JetBrains Mono', monospace; }
+  .vendor-item:hover { background: rgba(246,246,247,.12); }
+  .vendor-item .v-name { font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .vendor-item .v-tier { font-size: 9px; color: var(--slate3); letter-spacing: 1.5px; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; }
 
   /* Differentiators */
   .diff-grid {
@@ -216,7 +217,7 @@
     position: relative;
     overflow: hidden;
   }
-  .diff-card:hover { border-color: rgba(37,99,176,.3); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .diff-card:hover { border-color: rgba(26,43,69,.3); transform: translateY(-2px); box-shadow: var(--shadow-md); }
   .diff-card-icon { font-size: 32px; margin-bottom: 18px; }
   .diff-card h3 { font-size: 17px; color: var(--navy); margin-bottom: 10px; }
   .diff-card p  { font-size: 13px; color: var(--slate2); line-height: 1.85; }
@@ -277,7 +278,7 @@
     <h1 style="color:var(--white);max-width:720px;margin-bottom:24px;font-size:clamp(40px,5vw,68px);">
       Built on Expertise.<br/>Driven by Purpose.
     </h1>
-    <p style="color:rgba(255,255,255,.65);font-size:18px;max-width:580px;line-height:1.85;font-weight:300;">
+    <p style="color:rgba(246,246,247,.65);font-size:18px;max-width:580px;line-height:1.85;font-weight:300;">
       DAQAI Private Limited is a forward-thinking enterprise IT solutions company dedicated to securing,
       modernising, and transforming the organisations that matter most — in Defence, Government, and Healthcare.
     </p>
@@ -323,19 +324,19 @@
         <div class="eyebrow">At a Glance</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
           <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:20px 18px;text-align:center;">
-            <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--navy);">10<span style="color:var(--blue);">+</span></div>
+            <div style="font-family:'Manrope', sans-serif;font-size:36px;font-weight:700;color:var(--navy);">10<span style="color:var(--blue);">+</span></div>
             <div style="font-size:11px;color:var(--slate2);margin-top:4px;">Service Verticals</div>
           </div>
           <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:20px 18px;text-align:center;">
-            <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--navy);">3</div>
+            <div style="font-family:'Manrope', sans-serif;font-size:36px;font-weight:700;color:var(--navy);">3</div>
             <div style="font-size:11px;color:var(--slate2);margin-top:4px;">Critical Sectors</div>
           </div>
-          <div style="background:var(--bluelt);border:1px solid rgba(37,99,176,.15);border-radius:8px;padding:20px 18px;text-align:center;">
-            <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--blue);">24/7</div>
+          <div style="background:var(--bluelt);border:1px solid rgba(26,43,69,.15);border-radius:8px;padding:20px 18px;text-align:center;">
+            <div style="font-family:'Manrope', sans-serif;font-size:36px;font-weight:700;color:var(--blue);">24/7</div>
             <div style="font-size:11px;color:var(--slate2);margin-top:4px;">Managed Support</div>
           </div>
-          <div style="background:var(--bluelt);border:1px solid rgba(37,99,176,.15);border-radius:8px;padding:20px 18px;text-align:center;">
-            <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--blue);">ISO</div>
+          <div style="background:var(--bluelt);border:1px solid rgba(26,43,69,.15);border-radius:8px;padding:20px 18px;text-align:center;">
+            <div style="font-family:'Manrope', sans-serif;font-size:36px;font-weight:700;color:var(--blue);">ISO</div>
             <div style="font-size:11px;color:var(--slate2);margin-top:4px;">27001 Aligned</div>
           </div>
         </div>
@@ -471,8 +472,8 @@
 <div style="background:var(--navy);padding:64px 48px;">
   <div style="max-width:1240px;margin:0 auto;text-align:center;">
     <div class="eyebrow" style="color:var(--slate3);justify-content:center;margin-bottom:12px;">Technology Ecosystem</div>
-    <h2 style="color:var(--white);margin-bottom:16px;">Authorised by the <span style="color:var(--blue);">World's Best</span></h2>
-    <p style="color:rgba(255,255,255,.55);font-size:15px;max-width:520px;margin:0 auto 0;line-height:1.8;">Our partner certifications represent real investment in training, compliance, and accountability to the highest vendor standards.</p>
+    <h2 style="color:var(--white);margin-bottom:16px;">Authorised by the <span style="color:var(--white);text-decoration:underline;text-decoration-color:rgba(246,246,247,.4);">World's Best</span></h2>
+    <p style="color:rgba(246,246,247,.55);font-size:15px;max-width:520px;margin:0 auto 0;line-height:1.8;">Our partner certifications represent real investment in training, compliance, and accountability to the highest vendor standards.</p>
     <div class="vendor-strip">
       <div class="vendor-item">
         <div class="v-name">Lenovo</div>
@@ -546,12 +547,12 @@
       <ul class="fc-list">
         <li><a href="mailto:contact@daqai.org">contact@daqai.org</a></li>
         <li><a href="tel:+923215487114">+92 321 5487114</a></li>
-        <li style="color:rgba(255,255,255,.4);font-size:12px;margin-top:4px;">Islamabad, Pakistan</li>
+        <li style="color:rgba(246,246,247,.4);font-size:12px;margin-top:4px;">Islamabad, Pakistan</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 DAQAI Private Limited. All rights reserved.</span>
+    <span>© 2026 DAQAI Private Limited. All rights reserved.</span>
     <div class="cbadges">
       <span class="cbadge">Dell Technologies Authorized</span>
       <span class="cbadge">Lenovo 360 Authorized</span>
@@ -560,13 +561,13 @@
 </footer>
 
 <!-- MODAL -->
-<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(15,30,50,.55);backdrop-filter:blur(6px);"></div>
-<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(15,30,50,.22);overflow:hidden;">
-  <div style="background:linear-gradient(135deg,var(--navy),var(--slate));padding:32px 36px 28px;position:relative;">
-    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(255,255,255,.15);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;">Get In Touch</div>
-    <h3 style="font-family:'Playfair Display',serif;font-size:26px;color:#fff;font-weight:700;margin-bottom:6px;">Request a Consultation</h3>
-    <p style="font-size:13px;color:rgba(255,255,255,.65);">Fill in your details and our team will be in touch within 24 hours.</p>
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(26,43,69,.55);backdrop-filter:blur(6px);"></div>
+<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(26,43,69,.22);overflow:hidden;">
+  <div style="background: var(--navy);padding:32px 36px 28px;position:relative;">
+    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(246,246,247,.15);border:none;color:#f6f6f7;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
+    <div style="font-family:'IBM Plex Mono', monospace;font-size:9px;color:rgba(246,246,247,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;">Get In Touch</div>
+    <h3 style="font-family:'Manrope', sans-serif;font-size:26px;color:#f6f6f7;font-weight:700;margin-bottom:6px;">Request a Consultation</h3>
+    <p style="font-size:13px;color:rgba(246,246,247,.65);">Fill in your details and our team will be in touch within 24 hours.</p>
   </div>
   <div style="padding:32px 36px;">
     <form id="consult-form" onsubmit="submitForm(event)">
@@ -597,11 +598,11 @@
         <p style="font-size:11px;color:var(--slate2);">We'll respond within <strong>24 hours</strong>.</p>
         <button type="submit" class="btn btn-navy">Send Request →</button>
       </div>
-      <p id="form-error" style="color:#c0392b;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
+      <p id="form-error" style="color:var(--navy);font-weight:600;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
     </form>
     <div id="form-success" style="display:none;text-align:center;padding:24px 0;">
       <div style="font-size:48px;margin-bottom:16px;">✅</div>
-      <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:10px;">Thank you, <span id="success-name">there</span>!</h3>
+      <h3 style="font-family:'Manrope', sans-serif;font-size:24px;color:var(--navy);margin-bottom:10px;">Thank you, <span id="success-name">there</span>!</h3>
       <p style="font-size:14px;color:var(--slate2);margin-bottom:20px;">Your request has been sent. We'll be in touch within <strong>24 hours</strong>.</p>
       <div style="margin-bottom:10px;font-size:13px;">📧 <a href="mailto:contact@daqai.org" style="color:var(--blue);">contact@daqai.org</a></div>
       <div style="margin-bottom:24px;font-size:13px;">📞 <a href="tel:+923215487114" style="color:var(--blue);">+92 321 5487114</a></div>

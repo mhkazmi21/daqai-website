@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>DAQAI — Enterprise IT & Cybersecurity Solutions</title>
 <meta name="description" content="DAQAI Private Limited — Enterprise cybersecurity, IT infrastructure, and digital transformation solutions for Defence, Government, and Healthcare sectors in Pakistan."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="icon" type="image/png" href="logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="shared.css"/>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
@@ -32,13 +33,24 @@
 
 <!-- HERO -->
 <div class="hero">
+  <div class="hero-bg-slider" aria-hidden="true">
+    <div class="hero-slide active" style="background-image:url('images/hero-1.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-2.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-3.jpg');"></div>
+  </div>
+  <div class="hero-bg-overlay" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-left">
       <h1>Securing &amp;<br/><em>Transforming</em><br/>Enterprise IT</h1>
       <p class="hero-sub">Cybersecurity, IT infrastructure, and digital transformation solutions purpose-built for Defence, Government, and Healthcare sectors.</p>
       <div class="hero-actions">
-        <div class="btn btn-navy" onclick="openModal()">Request Consultation</div>
-        <a class="btn btn-outline" href="#services">Explore Services</a>
+        <div class="btn btn-blue" onclick="openModal()">Request Consultation</div>
+        <a class="btn btn-white" href="#services">Explore Services</a>
+      </div>
+      <div class="hero-dots" aria-label="Hero background slides">
+        <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
       </div>
     </div>
     <div class="hero-right">
@@ -214,9 +226,21 @@
     <div class="btn btn-blue" onclick="openModal()">Request a Consultation</div>
   </div>
   <div class="contact-grid">
-    <div class="cdet"><div class="cdet-label">Email</div><div class="cdet-val">contact@daqai.org</div></div>
-    <div class="cdet"><div class="cdet-label">Phone</div><div class="cdet-val">+92 051 2120115</div></div>
-    <div class="cdet"><div class="cdet-label">Headquarters</div><div class="cdet-val">78-E, 3rd floor, Office 3-C, Redco Plaza, Jinnah Avenue, Blue Area, Islamabad</div></div>
+    <div class="cdet">
+      <div class="cdet-icon">📧</div>
+      <div class="cdet-label">Email</div>
+      <div class="cdet-val"><a href="mailto:contact@daqai.org">contact@daqai.org</a></div>
+    </div>
+    <div class="cdet">
+      <div class="cdet-icon">📞</div>
+      <div class="cdet-label">Phone</div>
+      <div class="cdet-val"><a href="tel:+923215487114">+92 321 5487114</a></div>
+    </div>
+    <div class="cdet">
+      <div class="cdet-icon">🏢</div>
+      <div class="cdet-label">Headquarters</div>
+      <div class="cdet-val">78-E, 3rd floor, Office 3-C, Redco Plaza, Jinnah Avenue, Blue Area, Islamabad</div>
+    </div>
   </div>
 </div>
 
@@ -272,13 +296,13 @@
 </footer>
 
 <!-- MODAL -->
-<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(15,30,50,.55);backdrop-filter:blur(6px);"></div>
-<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(15,30,50,.22);overflow:hidden;">
-  <div style="background:linear-gradient(135deg,var(--navy),var(--slate));padding:32px 36px 28px;position:relative">
-    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(255,255,255,.15);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
-    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px">Get In Touch</div>
-    <h3 style="font-family:'Playfair Display',serif;font-size:26px;color:#fff;font-weight:700;margin-bottom:6px">Request a Consultation</h3>
-    <p style="font-size:13px;color:rgba(255,255,255,.65);">Fill in your details and our team will be in touch within 24 hours.</p>
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(26,43,69,.55);backdrop-filter:blur(6px);"></div>
+<div id="modal" style="display:none;position:fixed;z-index:1000;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,92vw);background:var(--white);border-radius:14px;box-shadow:0 24px 80px rgba(26,43,69,.22);overflow:hidden;">
+  <div style="background: var(--navy);padding:32px 36px 28px;position:relative">
+    <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:rgba(246,246,247,.15);border:none;color:#f6f6f7;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;">×</button>
+    <div style="font-family:'IBM Plex Mono', monospace;font-size:9px;color:rgba(246,246,247,.6);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px">Get In Touch</div>
+    <h3 style="font-family:'Manrope', sans-serif;font-size:26px;color:#f6f6f7;font-weight:700;margin-bottom:6px">Request a Consultation</h3>
+    <p style="font-size:13px;color:rgba(246,246,247,.65);">Fill in your details and our team will be in touch within 24 hours.</p>
   </div>
   <div style="padding:32px 36px">
     <form id="consult-form" onsubmit="submitForm(event)">
@@ -308,11 +332,11 @@
         <p style="font-size:11px;color:var(--slate2)">We'll respond within <strong>24 hours</strong>.</p>
         <button type="submit" class="btn btn-navy">Send Request →</button>
       </div>
-      <p id="form-error" style="color:#c0392b;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
+      <p id="form-error" style="color:var(--navy);font-weight:600;font-size:12px;margin-top:10px;text-align:center;display:none;"></p>
     </form>
     <div id="form-success" style="display:none;text-align:center;padding:24px 0">
       <div style="font-size:48px;margin-bottom:16px">✅</div>
-      <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:10px">Thank you, <span id="success-name">there</span>!</h3>
+      <h3 style="font-family:'Manrope', sans-serif;font-size:24px;color:var(--navy);margin-bottom:10px">Thank you, <span id="success-name">there</span>!</h3>
       <p style="font-size:14px;color:var(--slate2);margin-bottom:20px;">Your request has been sent. We'll be in touch within 24 hours.</p>
       <div style="margin-bottom:16px;font-size:13px;color:var(--navy);">📧 <a href="mailto:contact@daqai.org" style="color:var(--blue);">contact@daqai.org</a></div>
       <div style="margin-bottom:20px;font-size:13px;color:var(--navy);">📞 <a href="tel:+923215487114" style="color:var(--blue);">+92 321 5487114</a></div>
